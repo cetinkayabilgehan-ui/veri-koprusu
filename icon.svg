@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <!-- Veri Köprüsü ikonu: köprü + konum işareti -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0F6E56"/>
+  <path d="M8 44h48" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M10 44 Q32 14 54 44" fill="none" stroke="#9FE1CB" stroke-width="3.5" stroke-linecap="round"/>
+  <g stroke="#ffffff" stroke-width="2.2" stroke-linecap="round">
+    <path d="M21 31v13M32 27v17M43 31v13"/>
+  </g>
+  <path d="M32 6c-4.4 0-8 3.4-8 7.8C24 19.6 32 26 32 26s8-6.4 8-12.2C40 9.4 36.4 6 32 6z" fill="#EF9F27"/>
+  <circle cx="32" cy="13.6" r="3" fill="#ffffff"/>
+  <path d="M14 52h36" stroke="#5DCAA5" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="4 4"/>
+</svg>
