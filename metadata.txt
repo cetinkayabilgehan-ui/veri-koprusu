@@ -13,7 +13,7 @@ about=Veri Köprüsü ("Data Bridge") moves data in and out of QGIS from one sim
     Export: pick a layer, a format (GeoPackage, Shapefile, DXF, KML, KMZ, GeoJSON) and a target coordinate system. "Export layer" writes everything; "Send selection" writes only the features selected on the map.
 
     Türkçe: Dosyaları sürükleyip bırakın, koordinat sistemi otomatik bulunur ve veri haritada doğru yerine oturur. Katmanı veya yalnızca seçili objeleri istediğiniz koordinat sisteminde dışa aktarın.
-version=1.0.0
+version=1.0.2
 author=Bilgehan Çetinkaya
 email=cetinkayabilgehan@gmail.com
 tracker=https://github.com/cetinkayabilgehan-ui/veri-koprusu/issues
@@ -25,4 +25,7 @@ tags=import,export,crs,projection,reprojection,coordinate system,dxf,cad,netcad,
 experimental=False
 deprecated=False
 hasProcessingProvider=no
-changelog=1.0.0 - First public release: automatic source CRS detection worldwide, NetCAD NCZ reader, export of layers or selected features to any CRS.
+changelog=
+    1.0.2 - New icon.
+    1.0.1 - New high-resolution icon; narrower exception handling (security scan fixes); style errors are now written to the QGIS message log.
+    1.0.0 - First public release: automatic source CRS detection worldwide, NetCAD NCZ reader, export of layers or selected features to any CRS.
